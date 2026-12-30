@@ -2,13 +2,13 @@
   "schema": "taiqing.cloud-version.v2",
   "name": "太清异闻录",
   "version": "1.33",
-  "buildSeq": 9,
+  "buildSeq": 10,
   "minScriptSeq": 8,
   "defaultEdition": "hd",
   "releaseDate": "2026-12-30",
   "worldbookName": "太清异闻录",
-  "bundleUrl": "./taiqing-hot-bundle.json",
-  "bundleSha256": "c9f25c3d2000369f04e3d5a08d4d566bfb7720102b766e15512dd9941085041c",
+  "bundleUrl": "./b10-taiqing-hot-bundle.json",
+  "bundleSha256": "109ae7e893d844c7eb233895a3fa2ac6133a0d4b20ddac7e32fffeb455e24075",
   "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png",
   "summary": "五百年前甲子天倾，天庭绝迹，酆都三层崩乱。大昭景和七年，景和帝朱玄极以七境武圣之躯坐镇两京、铸仙如狱；九州外野妖鬼横行，世道邪七正三，十九道脉与民间阴行在乱世风烟中争渡求存。\n\n【核心玩法】支持八大代表出身即刻开局，或以六道根脚（凡躯、灵兽、草木、半妖、鬼灵、器神）、十九门庭与二百余种实效命格自由立命；内置九州十八方青绿舆图、阴阳坊市与五十部太清气运秘籍、十二古庙香火神契、玄黄十凶榜与九州玄鉴谱、六道寿烛与隔世四途轮回，百位具名人物与百余种山海凶祟奇灵全立绘登场。\n\n【游玩须知】请启用酒馆助手（TavernHelper）并开启角色卡自带脚本与局部正则。本卡默认为主推「原图无损版」，卡内右上角「灯 · 设置 → 云端检更」支持保留存档一键在线热更，亦可随时在线切换「原图无损版 / 轻量省流版」。",
   "highlights": [
@@ -22,32 +22,32 @@
     "hd": {
       "label": "原图无损版",
       "pngSizeMB": "65.12",
-      "pngSha256": "3b6573d24490d42d55ca16964e011fbb47330fb3e8fdef49cae8ef44a2d810a0",
-      "scriptsCharLen": 22912134,
-      "scriptsSha256": "df9da97faaeb5cd7b8e65338bca66e443f0f57517d7485df612d2eee684582e0",
+      "pngSha256": "c051624cf78ac78eb80991d0300e7d3686019c09b9e3d3b1704bd3c4ed880624",
+      "scriptsCharLen": 22913095,
+      "scriptsSha256": "c4168ac80c3fdb856e0a48c0024886937c85198ce320a219c86e0a656e8c0ef4",
       "chunks": [
-        "./chunks/scripts-hd-0.json",
-        "./chunks/scripts-hd-1.json",
-        "./chunks/scripts-hd-2.json",
-        "./chunks/scripts-hd-3.json",
-        "./chunks/scripts-hd-4.json",
-        "./chunks/scripts-hd-5.json",
-        "./chunks/scripts-hd-6.json",
-        "./chunks/scripts-hd-7.json",
-        "./chunks/scripts-hd-8.json"
+        "./chunks/b10-scripts-hd-0.json",
+        "./chunks/b10-scripts-hd-1.json",
+        "./chunks/b10-scripts-hd-2.json",
+        "./chunks/b10-scripts-hd-3.json",
+        "./chunks/b10-scripts-hd-4.json",
+        "./chunks/b10-scripts-hd-5.json",
+        "./chunks/b10-scripts-hd-6.json",
+        "./chunks/b10-scripts-hd-7.json",
+        "./chunks/b10-scripts-hd-8.json"
       ],
       "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png"
     },
     "standard": {
       "label": "轻量省流版",
-      "pngSizeMB": "26.34",
-      "pngSha256": "b652a6a81ed052cfe077ac3c97bb86172b0f884ac466d249681f30e58369e629",
-      "scriptsCharLen": 8067408,
-      "scriptsSha256": "cb35e4c8717a8ef2706a88cd12275dab92235158e6b4f0a9daeb00bdad2de63b",
+      "pngSizeMB": "26.35",
+      "pngSha256": "47c0e8924b242ffb50e82e8731d4a55bb5d71a5abda54face38ce5fcecec3657",
+      "scriptsCharLen": 8068369,
+      "scriptsSha256": "12b92e5fcf13c192c190eef5ee8077f8538f32a290648a96a73dfe8f0dadfec6",
       "chunks": [
-        "./chunks/scripts-standard-0.json",
-        "./chunks/scripts-standard-1.json",
-        "./chunks/scripts-standard-2.json"
+        "./chunks/b10-scripts-standard-0.json",
+        "./chunks/b10-scripts-standard-1.json",
+        "./chunks/b10-scripts-standard-2.json"
       ],
       "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu-lite.png"
     }

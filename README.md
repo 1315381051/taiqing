@@ -6,15 +6,15 @@
 
 | 版本 | 体积 | 说明 | 下载 |
 | :--- | :--- | :--- | :--- |
-| **✦ 原图无损版（默认主版）** | 约 **65.12 MB** | 保留全员原画无损立绘、11 位女角 2K 原图、`1344×756` 九州母图与 `720×960` 原画封面 | [直链下载 taiqing-yiwenlu.png](https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png) |
-| **◈ 轻量省流版（精压可选）** | 约 **26.34 MB** | 高清精压立绘，体积更小、导入与加载更轻快 | [直链下载 taiqing-yiwenlu-lite.png](https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu-lite.png) |
+| **✦ 原图无损版（默认主版）** | 约 **65.12 MB** | 保留全员原画无损立绘、11 位女角原画、`1344×756` 九州母图与 `720×960` 原画封面 | [直链下载 taiqing-yiwenlu.png](https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png) |
+| **◈ 轻量省流版（精压可选）** | 约 **26.35 MB** | 高清精压立绘，体积更小、导入与加载更轻快 | [直链下载 taiqing-yiwenlu-lite.png](https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu-lite.png) |
 
 ## 一键全量在线更新（保留全部聊天与存档）
 
 - 自 `v1.32` 起，卡内点击 **「灯 · 设置 → 云端检更」** 即可经 SHA-256 校验后原地全量同步世界书、局部正则、全部 3 个角色脚本与对应画质立绘，无需反复重导 PNG，亦可随时在弹窗内一键互切「原图无损版 / 轻量省流版」。
-- 若当前使用 `v1.31` 或更早版本，请先从 [Releases 最新版](https://github.com/1315381051/taiqing/releases/latest) 覆盖导入一次 `v1.33` 的 PNG（保留现有聊天记录即可）。
+- 自 `buildSeq: 10` 起全部热更包与分卷采用不可变序号文件名（`b10-*`），彻底杜绝 CDN 旧缓存串版导致 SHA-256 校验失败。
 
-## 当前版本：v1.33（buildSeq: 9 · 2026-12-30）
+## 当前版本：v1.33（buildSeq: 10 · 2026-12-30）
 
 - 【原图无损为主版】默认主卡与在线更新默认均切换为「原图无损版」，保留全员原画立绘、2K 女角原图与高清九州母图；「轻量省流版」仅作可选精压版供按需切换，彻底移除任何设备端标签并重写正式卡包简介。
 - 【开场创角与十九法脉修复】修复「靖异司试百户」与「平都滞留剑魂」预设名牌失效错位，补齐「军伍阳血武道」第十九法脉、蜀山剑宗印签与全部十八处初始地标，预置八大代表出身熟人关系。
