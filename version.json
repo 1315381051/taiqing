@@ -1,53 +1,53 @@
 {
   "schema": "taiqing.cloud-version.v2",
   "name": "太清异闻录",
-  "version": "1.33",
-  "buildSeq": 10,
+  "version": "1.34",
+  "buildSeq": 11,
   "minScriptSeq": 8,
   "defaultEdition": "hd",
   "releaseDate": "2026-12-30",
   "worldbookName": "太清异闻录",
-  "bundleUrl": "./b10-taiqing-hot-bundle.json",
-  "bundleSha256": "109ae7e893d844c7eb233895a3fa2ac6133a0d4b20ddac7e32fffeb455e24075",
+  "bundleUrl": "./b11-taiqing-hot-bundle.json",
+  "bundleSha256": "fae3bd3ac5e6ca34068ec32e680970158ed5be6b98e8046cab43a2d516fc369e",
   "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png",
-  "summary": "五百年前甲子天倾，天庭绝迹，酆都三层崩乱。大昭景和七年，景和帝朱玄极以七境武圣之躯坐镇两京、铸仙如狱；九州外野妖鬼横行，世道邪七正三，十九道脉与民间阴行在乱世风烟中争渡求存。\n\n【核心玩法】支持八大代表出身即刻开局，或以六道根脚（凡躯、灵兽、草木、半妖、鬼灵、器神）、十九门庭与二百余种实效命格自由立命；内置九州十八方青绿舆图、阴阳坊市与五十部太清气运秘籍、十二古庙香火神契、玄黄十凶榜与九州玄鉴谱、六道寿烛与隔世四途轮回，百位具名人物与百余种山海凶祟奇灵全立绘登场。\n\n【游玩须知】请启用酒馆助手（TavernHelper）并开启角色卡自带脚本与局部正则。本卡默认为主推「原图无损版」，卡内右上角「灯 · 设置 → 云端检更」支持保留存档一键在线热更，亦可随时在线切换「原图无损版 / 轻量省流版」。",
+  "summary": "五百年前甲子天倾，天庭绝迹，酆都三层崩乱。大昭景和七年，景和帝朱玄极以七境武圣之躯坐镇两京、铸仙如狱；九州外野妖鬼横行，世道邪七正三，十九道脉与民间阴行在乱世风烟中争渡求存。\n\n【核心玩法】支持八大代表出身即刻开局，或以六道根脚（凡躯、灵兽、草木、半妖、鬼灵、器神）、十九门庭与二百三十六条实效命格自由立命；内置九州十八方青绿舆图、阴阳坊市与一百部太清气运秘籍（三店品阶升序无倒挂）、十二古庙香火神契、玄黄十凶榜与九州玄鉴谱、六道寿烛与隔世四途轮回、三层防全知知情边界，九十六位具名人物与一百二十六种山海凶祟奇灵全立绘登场。\n\n【游玩须知】请启用酒馆助手（TavernHelper）并开启角色卡自带脚本与局部正则。本卡默认为主推「原图无损版」，卡内右上角「灯 · 设置 → 云端检更」支持保留存档一键在线热更，亦可随时在线切换「原图无损版 / 轻量省流版」。",
   "highlights": [
-    "【原图无损为主版】默认主卡与在线更新默认均切换为「原图无损版」，保留全员原画立绘、2K 女角原图与高清九州母图；「轻量省流版」仅作可选精压版供按需切换，彻底移除任何设备端标签并重写正式卡包简介。",
-    "【开场创角与十九法脉修复】修复「靖异司试百户」与「平都滞留剑魂」预设名牌失效错位，补齐「军伍阳血武道」第十九法脉、蜀山剑宗印签与全部十八处初始地标，预置八大代表出身熟人关系。",
-    "【言谈气泡全覆与妖鬼精分】补齐其余二十五位具名角色专属言谈气泡与称谓别名，全谱九十六位人物与十凶悉数配齐；修正十三位人类道脉角色带头衔对话被误判为幽冥气泡的问题。",
-    "【轮回跨世彻底洗净】修复四途轮回时前世阴德罪孽、本命器物、实体行囊、银钱与声名残留，并自动将途三保留术法挂入出手位。",
-    "【世界书校订】清理残余出戏措辞并同步十八方地标表述，支持保留全部聊天楼层与角色存档一键在线更新。"
+    "【百卷气运箓与三店升序】气运商店由 50 部扩充至 100 部（覆盖全门庭与六道根脚，新增品阶快筛签）；阳世符药肆、白灯鬼市、气运商店统一严格按品阶与价格升序排列，彻底消除跨槽位价格与战力倒挂。",
+    "【三层防全知系统实装】新增常驻《防全知与角色知情边界天律》并瘦身蓝灯名录（拆分五方地域绿灯）；脚本每轮动态贴脸注入在场/不在场盲区、遮面隐踪锁、潜伏暗案未泄与十凶墨封提示；修复普渡慈航老僧态气泡提前剧透。",
+    "【全卡十五项实盘修复】修正蜀山被劫持到鬼门关与闽域误吸泉州；修复开场正统道脉拿不到三山道箓匣、骨龄锁死与废弃备战栏，补齐八大出身熟人关系并校准钟馗/一休/燕赤霞境位；新增打字输入焦点保护与异步写档串行锁彻底解决断焦与连点回弹。",
+    "【全天赋与轮回/众生谱补全】打通全部 236 条天赋确定性数值生效；五诀详情页补传境界并显式提示压境渐封；修复轮回途二/途三遗留前世数据与非法品阶；补齐《众生谱》全部 96 人境界牌、性格标签与严九冥立绘映射。",
+    "【视觉对比度与底层加固】修复古麻旧卷主题下《万象》顶栏与天下大势低对比度字色及开场壁画印章亮度；补全 schema.js 全量 passthrough 兼容、原版状态栏寿元声名气运、定时器清理与正则历史裁剪。"
   ],
   "editions": {
     "hd": {
       "label": "原图无损版",
-      "pngSizeMB": "65.12",
-      "pngSha256": "c051624cf78ac78eb80991d0300e7d3686019c09b9e3d3b1704bd3c4ed880624",
-      "scriptsCharLen": 22913095,
-      "scriptsSha256": "c4168ac80c3fdb856e0a48c0024886937c85198ce320a219c86e0a656e8c0ef4",
+      "pngSizeMB": "65.26",
+      "pngSha256": "cce9e4a5171911f6ed0b196cfb1f8e6c709b5d5c907af76303ce51eae4d6b0e0",
+      "scriptsCharLen": 22947487,
+      "scriptsSha256": "d7e4476bad86271bfbe2c5b1792625129a7bbc4e0e867b084a1545e54a927a9f",
       "chunks": [
-        "./chunks/b10-scripts-hd-0.json",
-        "./chunks/b10-scripts-hd-1.json",
-        "./chunks/b10-scripts-hd-2.json",
-        "./chunks/b10-scripts-hd-3.json",
-        "./chunks/b10-scripts-hd-4.json",
-        "./chunks/b10-scripts-hd-5.json",
-        "./chunks/b10-scripts-hd-6.json",
-        "./chunks/b10-scripts-hd-7.json",
-        "./chunks/b10-scripts-hd-8.json"
+        "./chunks/b11-scripts-hd-0.json",
+        "./chunks/b11-scripts-hd-1.json",
+        "./chunks/b11-scripts-hd-2.json",
+        "./chunks/b11-scripts-hd-3.json",
+        "./chunks/b11-scripts-hd-4.json",
+        "./chunks/b11-scripts-hd-5.json",
+        "./chunks/b11-scripts-hd-6.json",
+        "./chunks/b11-scripts-hd-7.json",
+        "./chunks/b11-scripts-hd-8.json"
       ],
       "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png"
     },
     "standard": {
       "label": "轻量省流版",
-      "pngSizeMB": "26.35",
-      "pngSha256": "47c0e8924b242ffb50e82e8731d4a55bb5d71a5abda54face38ce5fcecec3657",
-      "scriptsCharLen": 8068369,
-      "scriptsSha256": "12b92e5fcf13c192c190eef5ee8077f8538f32a290648a96a73dfe8f0dadfec6",
+      "pngSizeMB": "26.49",
+      "pngSha256": "c6841bf2bfe94e044216262c2eb7dccba08be5ec43b5f040b46d4d7bf788f8b5",
+      "scriptsCharLen": 8102761,
+      "scriptsSha256": "78ff46a18c2b3a9c47c9dc4fa033c2c7973eaff2ed1dc26df518cb3ba588677b",
       "chunks": [
-        "./chunks/b10-scripts-standard-0.json",
-        "./chunks/b10-scripts-standard-1.json",
-        "./chunks/b10-scripts-standard-2.json"
+        "./chunks/b11-scripts-standard-0.json",
+        "./chunks/b11-scripts-standard-1.json",
+        "./chunks/b11-scripts-standard-2.json"
       ],
       "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu-lite.png"
     }
