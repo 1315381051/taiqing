@@ -1,0 +1,17 @@
+{
+  "schema": "taiqing.cloud-version.v1",
+  "name": "太清异闻录",
+  "version": "1.2",
+  "releaseDate": "2026-12-30",
+  "worldbookName": "太清异闻录 v1.2",
+  "bundleUrl": "./taiqing-hot-bundle.json",
+  "bundleSha256": "04dd13d05a47a5ad7c1ec0794c0342e3806e28df63d1746eb3d66586f75fa52f",
+  "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png",
+  "highlights": [
+    "修复「赵惊鸿麾下试百户」与「林九娘」气泡立绘串台，以及人类提及尸油浮尸误触鬼绿气泡问题",
+    "新增「命主.声名」七阶声名与五种风评底色、六重活世涟漪及「微服敛迹」遮容效果",
+    "新增正邪互斥《钦天云笈·九州玄鉴谱》双卷实力榜与「万象」六卷布局（风·众·谱·缉·异·考）",
+    "扩充世界书至 322 条、新增 <玄鉴登谱箓> 第 25 卷行内古卷并同步 4C/4N/4H 三套专配预设",
+    "出厂默认绑定 1315381051/taiqing 双通道云端检更（玩家零配置开箱即用，保留当前存档）"
+  ]
+}
