@@ -1,19 +1,52 @@
 {
-  "schema": "taiqing.cloud-version.v1",
+  "schema": "taiqing.cloud-version.v2",
   "name": "太清异闻录",
-  "version": "1.31",
-  "buildSeq": 7,
-  "minScriptSeq": 7,
+  "version": "1.32",
+  "buildSeq": 8,
+  "minScriptSeq": 8,
   "releaseDate": "2026-12-30",
   "worldbookName": "太清异闻录",
   "bundleUrl": "./taiqing-hot-bundle.json",
-  "bundleSha256": "f815fc0bb941908a3705bceb458f1f75303b190fce9f64f70d8c00d1d47668af",
+  "bundleSha256": "516bfff8efba719bdb29e0b7b1244781b9277b3ac39e698dc7e1d64f39704be1",
   "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png",
+  "editions": {
+    "standard": {
+      "label": "手机 / 通用高清轻量版",
+      "pngSizeMB": "26.32",
+      "pngSha256": "e8d4f1f7ae6138ebb0de88924729aaa2c32f4f26a9c0d28b1efeba7d9a13189a",
+      "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png",
+      "scriptsCharLen": 8059810,
+      "scriptsSha256": "a40eb50b728729e5fdbe06eedea1e86b6486fa9e3d19b9adbd2a3afeedb192f2",
+      "chunks": [
+        "./chunks/scripts-standard-0.json",
+        "./chunks/scripts-standard-1.json",
+        "./chunks/scripts-standard-2.json"
+      ]
+    },
+    "hd": {
+      "label": "电脑典藏全高清原画版",
+      "pngSizeMB": "65.09",
+      "pngSha256": "2fc7b67a2a9fb9b6624a5408363fee075f30fa1796fcca7a4ebca15edcda40b0",
+      "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu-hd.png",
+      "scriptsCharLen": 22904536,
+      "scriptsSha256": "e80f97002c5104e90f678bc944ab4ffac2b1012249409bb072cd2cebc89e8a0a",
+      "chunks": [
+        "./chunks/scripts-hd-0.json",
+        "./chunks/scripts-hd-1.json",
+        "./chunks/scripts-hd-2.json",
+        "./chunks/scripts-hd-3.json",
+        "./chunks/scripts-hd-4.json",
+        "./chunks/scripts-hd-5.json",
+        "./chunks/scripts-hd-6.json",
+        "./chunks/scripts-hd-7.json",
+        "./chunks/scripts-hd-8.json"
+      ]
+    }
+  },
   "highlights": [
-    "【高清瘦身】全卡 105 幅人物立绘、18 款预设头像与开局四幕精压为高清 WebP，封面等比优化为标准 PNG，总体积大幅瘦身约三分之二、锐利不糊，导入轻快流畅",
-    "【舆图根治】修复主角头像飞偏盖住邻城、地标按压瞬移躲手指与全屏展卷竖向拉伸变形；扩大地标手指触控热区支持轻触即切，补回全屏缩放归位栏并拉开 18 地标拥挤间距",
-    "【秘籍校衡】修复《太清气运箓》最高两档「绝品 / 传世」误判跌回凡品倒挂问题，重调压境曲线保证跨境界严格递增并同显全解加成；补齐阳世 33 件、鬼市 26 件商品显式品阶",
-    "【防坑修缮】阳世/鬼市秘籍加装已习得防重复购买拦截，修复手作案把纸马/朱砂丸/墨斗线误当原料的判断漏洞，行囊顶栏补显「天道气运」",
-    "【热更加固】固定绑定世界书名为「太清异闻录」，重写云端热更支持旧书名识别、CCv3 转酒馆标准格式、缺失自动新建重绑，并在大更版自动锁定热更按钮提示下载完整 PNG"
+    "【真·全量在线更新】彻底打通全量原地热更：点击「检更」即可经 SHA-256 校验后把世界书（363条）、正则（42条）、全部 3 个角色脚本与对应画质立绘一次性在线写入角色卡并热重载生效，聊天记录与存档完整保留",
+    "【双画质版本 + 在线互切】新增「电脑典藏全高清原画版」（含 11 位女角 2K 无损原图、94 位原画立绘、1344×756 九州母图与原画封面）与「手机/通用高清轻量版」（约 26.3 MB），支持检更弹窗一键在线切换画质",
+    "【三源镜像防断连】自动按 jsDelivr → testingcf → GitHub Raw 顺序拉取分卷，任一片校验不符立即中止，绝不写坏当前卡片",
+    "【完整继承 v1.31 修复】含舆图头像居中、单点即切、全屏 16:9 展卷、50 本气运秘籍与阴阳坊市品阶校衡、秘籍防重购与行囊气运显示"
   ]
 }
