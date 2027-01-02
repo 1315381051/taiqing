@@ -1,53 +1,52 @@
 {
   "schema": "taiqing.cloud-version.v2",
   "name": "太清异闻录",
-  "version": "1.34",
-  "buildSeq": 11,
+  "version": "1.35",
+  "buildSeq": 12,
   "minScriptSeq": 8,
   "defaultEdition": "hd",
-  "releaseDate": "2026-12-30",
+  "releaseDate": "2027-01-02",
   "worldbookName": "太清异闻录",
-  "bundleUrl": "./b11-taiqing-hot-bundle.json",
-  "bundleSha256": "fae3bd3ac5e6ca34068ec32e680970158ed5be6b98e8046cab43a2d516fc369e",
+  "bundleUrl": "./b12-taiqing-hot-bundle.json",
+  "bundleSha256": "1b97bb5a7d01ee51579bd6f4dddd43034184b4c4c0ca8b4938c2e87abab87763",
   "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png",
   "summary": "五百年前甲子天倾，天庭绝迹，酆都三层崩乱。大昭景和七年，景和帝朱玄极以七境武圣之躯坐镇两京、铸仙如狱；九州外野妖鬼横行，世道邪七正三，十九道脉与民间阴行在乱世风烟中争渡求存。\n\n【核心玩法】支持八大代表出身即刻开局，或以六道根脚（凡躯、灵兽、草木、半妖、鬼灵、器神）、十九门庭与二百三十六条实效命格自由立命；内置九州十八方青绿舆图、阴阳坊市与一百部太清气运秘籍（三店品阶升序无倒挂）、十二古庙香火神契、玄黄十凶榜与九州玄鉴谱、六道寿烛与隔世四途轮回、三层防全知知情边界，九十六位具名人物与一百二十六种山海凶祟奇灵全立绘登场。\n\n【游玩须知】请启用酒馆助手（TavernHelper）并开启角色卡自带脚本与局部正则。本卡默认为主推「原图无损版」，卡内右上角「灯 · 设置 → 云端检更」支持保留存档一键在线热更，亦可随时在线切换「原图无损版 / 轻量省流版」。",
   "highlights": [
-    "【百卷气运箓与三店升序】气运商店由 50 部扩充至 100 部（覆盖全门庭与六道根脚，新增品阶快筛签）；阳世符药肆、白灯鬼市、气运商店统一严格按品阶与价格升序排列，彻底消除跨槽位价格与战力倒挂。",
-    "【三层防全知系统实装】新增常驻《防全知与角色知情边界天律》并瘦身蓝灯名录（拆分五方地域绿灯）；脚本每轮动态贴脸注入在场/不在场盲区、遮面隐踪锁、潜伏暗案未泄与十凶墨封提示；修复普渡慈航老僧态气泡提前剧透。",
-    "【全卡十五项实盘修复】修正蜀山被劫持到鬼门关与闽域误吸泉州；修复开场正统道脉拿不到三山道箓匣、骨龄锁死与废弃备战栏，补齐八大出身熟人关系并校准钟馗/一休/燕赤霞境位；新增打字输入焦点保护与异步写档串行锁彻底解决断焦与连点回弹。",
-    "【全天赋与轮回/众生谱补全】打通全部 236 条天赋确定性数值生效；五诀详情页补传境界并显式提示压境渐封；修复轮回途二/途三遗留前世数据与非法品阶；补齐《众生谱》全部 96 人境界牌、性格标签与严九冥立绘映射。",
-    "【视觉对比度与底层加固】修复古麻旧卷主题下《万象》顶栏与天下大势低对比度字色及开场壁画印章亮度；补全 schema.js 全量 passthrough 兼容、原版状态栏寿元声名气运、定时器清理与正则历史裁剪。"
+    "【寿元/愿力/主线/奖励全链路根治】修复原生 MVU 长补丁半截中断时跳过主线完结与奖励落账的漏洞（逐条核对无损补齐且绝不二次加值）；破境自动按六道与天赋阶梯同步拔升寿元上限与气机上限，跨年自动递增骨龄；补齐香火愿力定量进账规则与贴脸账本必结核验令；已完成剧情线同世并集永不丢失。",
+    "【五诀神通永固防丢与老存档自动追回】彻底根治中后期领悟新招导致老招消失的三大真凶：自动剥除书名号合并重名并保留最高火候品阶、槽位挂载（含溢出心法）反向补录总库、同世单调合并上一楼与历史楼层全部旧招（跨世轮回严格隔离）；新增气运参悟双缓存同步与发消息前等写档落盘保护，并在五诀神通库增加总门数统计、六类筛选签与换槽保留提示。",
+    "【紫匣/万象二次点开归位根治】修复全屏《万象》二次进入卡在详情页或残留搜索词的问题，详情页常驻顶部六卷快捷切换栏；原版悬浮「紫绶匣」等全部悬浮匣直接接入完整《万象》图鉴（风物/十九门派/十四凶地开匣即见），保留「因果暗幕」切页且每次开匣自动归位。",
+    "【兼容与画质保持】保持默认主推「原图无损版」与可选「轻量省流版」双版在线热更，不触碰外部预设与角色存档；升级后打开老存档即可自动追溯找回同世早先遗失的旧术法神通。"
   ],
   "editions": {
     "hd": {
       "label": "原图无损版",
-      "pngSizeMB": "65.26",
-      "pngSha256": "cce9e4a5171911f6ed0b196cfb1f8e6c709b5d5c907af76303ce51eae4d6b0e0",
-      "scriptsCharLen": 22947487,
-      "scriptsSha256": "d7e4476bad86271bfbe2c5b1792625129a7bbc4e0e867b084a1545e54a927a9f",
+      "pngSizeMB": "65.36",
+      "pngSha256": "c834cfa5a66ba1b50e2c103020b0715aea76dba9a64fb4f847d3196b69c62193",
+      "scriptsCharLen": 22980090,
+      "scriptsSha256": "d9c6e983dae9e692e90f5f9a42584af418db488b0c36b3f0451e1d3eca8a931c",
       "chunks": [
-        "./chunks/b11-scripts-hd-0.json",
-        "./chunks/b11-scripts-hd-1.json",
-        "./chunks/b11-scripts-hd-2.json",
-        "./chunks/b11-scripts-hd-3.json",
-        "./chunks/b11-scripts-hd-4.json",
-        "./chunks/b11-scripts-hd-5.json",
-        "./chunks/b11-scripts-hd-6.json",
-        "./chunks/b11-scripts-hd-7.json",
-        "./chunks/b11-scripts-hd-8.json"
+        "./chunks/b12-scripts-hd-0.json",
+        "./chunks/b12-scripts-hd-1.json",
+        "./chunks/b12-scripts-hd-2.json",
+        "./chunks/b12-scripts-hd-3.json",
+        "./chunks/b12-scripts-hd-4.json",
+        "./chunks/b12-scripts-hd-5.json",
+        "./chunks/b12-scripts-hd-6.json",
+        "./chunks/b12-scripts-hd-7.json",
+        "./chunks/b12-scripts-hd-8.json"
       ],
       "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu.png"
     },
     "standard": {
       "label": "轻量省流版",
-      "pngSizeMB": "26.49",
-      "pngSha256": "c6841bf2bfe94e044216262c2eb7dccba08be5ec43b5f040b46d4d7bf788f8b5",
-      "scriptsCharLen": 8102761,
-      "scriptsSha256": "78ff46a18c2b3a9c47c9dc4fa033c2c7973eaff2ed1dc26df518cb3ba588677b",
+      "pngSizeMB": "26.58",
+      "pngSha256": "2e91afa207f64cf0476094e6a2fa1bc3f85e85b8fb38feb40cedab5f4ce04c4a",
+      "scriptsCharLen": 8135364,
+      "scriptsSha256": "b6fda71892379910962f5a1ca85f5ddc6a9e84b86fdfadf9b6bc6f47765c9f78",
       "chunks": [
-        "./chunks/b11-scripts-standard-0.json",
-        "./chunks/b11-scripts-standard-1.json",
-        "./chunks/b11-scripts-standard-2.json"
+        "./chunks/b12-scripts-standard-0.json",
+        "./chunks/b12-scripts-standard-1.json",
+        "./chunks/b12-scripts-standard-2.json"
       ],
       "downloadPngUrl": "https://github.com/1315381051/taiqing/releases/latest/download/taiqing-yiwenlu-lite.png"
     }
